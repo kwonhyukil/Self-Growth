@@ -1,7 +1,28 @@
-# Self Growth Log
+# Self-Growth Log
+
+> **감정 기록과 일본어 자기표현을 AI 인사이트·성장 지표로 잇는 개인 성장 로그 앱**
+
+<p>
+  <img src="https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 18" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL 8" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+</p>
 
 Self Growth Log는 감정 기록, 일본어 자기표현 연습, AI 피드백, 자기 통찰을 하나의 루프로 묶은 개인 성장 기록 앱입니다.  
 사용자는 한국어로 경험을 정리하고, 일본어 문장을 다듬고, AI 질문과 요약을 통해 생각을 더 또렷하게 언어화할 수 있습니다.
+
+## 3대 핵심 루프
+
+| # | 루프 | 하는 일 |
+| --- | --- | --- |
+| 1 | **감정·경험 기록** | 한국어로 사건과 감정 강도를 기록하고, 같은 경험을 일본어 초안으로 옮깁니다. |
+| 2 | **JaCheck · Rewrite** | 일본어 문장을 점검해 점수와 이슈를 뽑고, 수정본을 다시 검사해 이전 결과와 비교합니다. |
+| 3 | **Verbalization · Growth Snapshot** | 브레인스토밍과 심층 질문에 답하면 AI 인사이트와 6대 성장 지표에 반영됩니다. |
 
 ## 프로젝트 개요
 
@@ -223,6 +244,9 @@ flowchart LR
 - `revisionEffort`
 - `verbalizationClarity`
 
+<details>
+<summary>📡 API 엔드포인트 상세 보기</summary>
+
 ## API 개요
 
 모든 API는 `/api` 아래에 구성됩니다.
@@ -273,6 +297,8 @@ flowchart LR
 | `GET` | `/api/stats/ja-improvement` | JaCheck 개선 추세 |
 | `GET` | `/api/stats/growth` | 성장 스냅샷 |
 | `POST` | `/api/stats/growth/refresh` | 성장 스냅샷 강제 갱신 |
+
+</details>
 
 ## 테스트와 검증
 
